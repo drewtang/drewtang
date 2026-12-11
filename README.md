@@ -1,37 +1,14 @@
-# Hi, I'm Drew Dillon 👋
+# Hey, I’m Drew 👋
 
-**CEO & Founder at Brief**
+**The tests are green. Does anyone remember why we built this?**
 
-## 🚀 About Me
+I’m the co-founder and CEO of [Brief](https://usebrief.com/). We’re building a product strategy agent that helps teams and their coding agents find what customers asked for, what the team decided, and why.
 
-I build AI infrastructure for product teams. With 19+ years scaling startups, I led Yammer's Product & Platform team (employee #60) from $1.5M to $30M ARR through Microsoft's $1.2B acquisition. Since then, I've worked with 20+ startups as fractional Chief Product Officer, consistently doubling engineering velocity.
+Before Brief, I led product and platform at Yammer. I still have a soft spot for tools that help people find the one conversation that explains everything.
 
-Now building **Brief** - the AI Chief Product Officer that gives coding agents business judgment. Brief prevents catastrophic AI mistakes by providing context, decision memory, and priority intelligence to development teams.
+### On GitHub lately
 
-## 🛠️ Current Projects
+- [Brief for Claude Code](https://github.com/brief-hq/brief-plugins) · Ask about product decisions and customer context from Claude Code or Cowork.
+- [Brief for Cursor](https://github.com/brief-hq/brief-cursor-plugin) · Bring those same answers into Cursor before your agent starts changing things.
 
-### Some of my experiments
-* **JSON RAG Integration** - Nested JSON chunking and summarization for AI context systems
-  * [Repository](https://github.com/Mocksi/json-rag)
-* **HAR Analyzer** - AI-powered HTTP Archive analysis with persona-based insights
-  * [Frontend](https://github.com/Mocksi/HarCensor) | [Backend](https://github.com/Mocksi/HarCensor-backend)
-
-### Personal
-* **Skyview** - Real-time analytics for Bluesky social network
-  * [Repository](https://github.com/drewtang/skyview)
-
-## 💻 Tech Stack
-
-* **Languages**: Python, JavaScript/TypeScript, Ruby
-* **Frameworks**: React, Django, Rails, Express.js
-* **AI/ML**: OpenAI, RAG systems, LLM integrations
-* **Infrastructure**: Redis, Docker, AWS, Render.com
-
-## 🤝 Connect
-
-* [LinkedIn](https://www.linkedin.com/in/drewdil/)
-* [Brief](https://briefhq.ai)
-
----
-
-*Building product judgment systems for the age of AI agents*
+[Brief](https://usebrief.com/) · [LinkedIn](https://www.linkedin.com/in/drewdil/)
